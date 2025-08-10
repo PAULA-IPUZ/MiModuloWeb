@@ -1,0 +1,5 @@
+com\BusinesSoft\resources\JakartaEE8Resource.class
+com\BusinesSoft\servlets\FormServlet.class
+com\BusinesSoft\JakartaRestConfiguration.class
+com\BusinesSoft\servlets\BuscarServlet.class
+com\BusinesSoft\servlets\RegistroServlet.class
